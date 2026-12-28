@@ -1,0 +1,88 @@
+{
+  "semantic": {
+    "text": {
+      "primary": {
+        "$value": "#1f3a34"
+      },
+      "secondary": {
+        "$value": "#555555"
+      },
+      "link": {
+        "$value": "#2e5c52"
+      },
+      "on-action": {
+        "$value": "#ffffff"
+      },
+      "tertiary": {
+        "$value": "#555555"
+      }
+    },
+    "surface": {
+      "page": {
+        "$value": "#ffffff"
+      },
+      "card": {
+        "$value": "#ffffff"
+      },
+      "raised": {
+        "$value": "#ffffff"
+      }
+    },
+    "action": {
+      "primary": {
+        "$value": "#50715e"
+      }
+    },
+    "border": {
+      "strong": {
+        "$value": "#6d8f7a"
+      },
+      "default": {
+        "$value": "#dae2dd"
+      }
+    }
+  },
+  "dark": {
+    "text": {
+      "primary": {
+        "$value": "#f7f5f2"
+      },
+      "secondary": {
+        "$value": "#c2d3cb"
+      },
+      "link": {
+        "$value": "#a7cbb4"
+      },
+      "on-action": {
+        "$value": "#213730"
+      },
+      "tertiary": {
+        "$value": "#c2d3cb"
+      }
+    },
+    "surface": {
+      "page": {
+        "$value": "#1b1f1e"
+      },
+      "card": {
+        "$value": "#213730"
+      },
+      "raised": {
+        "$value": "#213730"
+      }
+    },
+    "action": {
+      "primary": {
+        "$value": "#a7cbb4"
+      }
+    },
+    "border": {
+      "strong": {
+        "$value": "#9fbbb0"
+      },
+      "default": {
+        "$value": "#47655a"
+      }
+    }
+  }
+}
