@@ -142,3 +142,18 @@ footer { padding:2.5rem 0; border-top:var(--rule); flex-wrap:wrap; font-size:.9r
   .home { background:var(--surface-card) }
 }
 
+
+.google-reviews {
+  width:min(90%,72rem);
+  margin:auto;
+  border-top:var(--rule);
+  padding-block:calc(var(--section) * .65);
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+}
+.google-reviews h2 { font-size:clamp(1.6rem,3vw,2.25rem) }
+.google-reviews strong { color:var(--text-primary) }
+.google-reviews .stars { color:#e5a01a; letter-spacing:.12em; font-size:1.25rem; vertical-align:middle }

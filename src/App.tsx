@@ -98,6 +98,7 @@ function Photos() {
 }
 
 function Accueil() {
+  const rating = agence.googleRating
   const video = useRef<HTMLVideoElement>(null)
   const [playing, setPlaying] = useState(false)
   const [failed, setFailed] = useState(false)
@@ -133,6 +134,15 @@ function Accueil() {
         <p>Basée à Mermoz, notre agence vous accompagne pour acheter, louer ou vendre un bien à Dakar et au Sénégal.</p>
         <a className="text-link" href="#/contact">Nous contacter →</a>
       </div>
+    </section>
+    <section className="google-reviews">
+      <div>
+        <h2>Avis Google</h2>
+        <p><span className="stars" aria-hidden="true">{"★".repeat(Math.round(rating.score))}</span> <strong>{rating.score.toFixed(1).replace(".", ",")} / 5</strong> · {rating.count} avis</p>
+      </div>
+      <a className="text-link" href={rating.url} target="_blank" rel="noopener noreferrer">
+        Lire les avis sur Google Maps ↗
+      </a>
     </section>
   </main>
 }

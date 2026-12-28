@@ -10,6 +10,7 @@ export const siteContent = {
   email: 'immologementrassoul@gmail.com',
   emailHref: 'mailto:immologementrassoul@gmail.com',
   location: 'Mermoz Sacré-Cœur, Dakar, Sénégal',
+  googleRating: { score: 5, count: 2, url: "https://www.google.com/maps?cid=13895849507486182070" },
   services: [
     {
       number: '01',
